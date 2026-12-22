@@ -1,5 +1,7 @@
 # Gears of War – čeština pro Xbox 360
 
+> **Rozsah návodu** — Repozitář nyní obsahuje pouze dokumentaci. Upravená TU5 a české texty nejsou distribuovány. Následující postup dokumentuje původní verzi pro oprávněné uživatele. Návod neuděluje oprávnění k dalšímu šíření.
+
 Hotová česká lokalizace původního **Gears of War** pro Xbox 360 ve formě
 jediného Title Update balíčku.
 
@@ -21,7 +23,7 @@ Projekt je určen pro konzole s RGH/JTAG:
 
 ## Instalace
 
-1. Stáhněte a rozbalte `GOW_X360_CZ_FINAL.zip`.
+1. Rozbalte vlastní oprávněnou kopii `GOW_X360_CZ_FINAL.zip`.
 2. Zálohujte případný stávající Title Update hry.
 3. Soubor
 
